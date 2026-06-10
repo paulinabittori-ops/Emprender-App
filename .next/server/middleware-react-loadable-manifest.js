@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"pages\\\\index.js -> ../src/App":{"id":467,"files":["static/chunks/467.677a21bdc8770803.js"]}}';
